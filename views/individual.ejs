@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Indivisual Page</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <h3>Indivisual Medicine</h3>
+    <div class="box">
+      <h3>Id : <%= indMed._id %></h3>
+      <p>Name : <%= indMed.name %></p>
+      <p>Price : <%= indMed.price %></p>
+      <p>Quantity : <%= indMed.quantity %></p>
+      <p>Category : <%= indMed.category %></p>
+    </div>
+    <br />
+    <a href="/medicines"><button>back to show page</button></a>
+  </body>
+</html>

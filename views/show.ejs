@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>show medicine</title>
+    <link rel="stylesheet" href="/style.css">
+  </head>
+  <body>
+    <h3>Show Medicine</h3>
+    <a href="/medicines/new"><button>Add New Medicine</button></a>
+    <br/>
+    <% for(let med of allMed) { %>
+      <div class="box">
+       <p>Name : <%= med.name %></p>
+       <p>Price : <%= med.price  %></p>
+       <p>Quantity : <%= med.quantity %></p>
+       <p>Category : <%= med.category %></p>
+       <p>Available : 
+        <% if(med.isAvailable == true) { %>
+          <%= "yes" %>
+        <% } %>
+      </p>
+       <p>Time : <%= med.updatedAt.toString().split(" ")[4] %></p>
+       <p>Date : <%= med.updatedAt.toString().split(" ").slice(1, 4).join("-")%></p>
+       <a href="/medicines/<%= med._id %>/edit"><button>EDIT</button></a>
+       <a href="/medicines/<%= med._id %>"><button>DETAILS</button></a>
+       <br>
+       <br>
+       <form action="/medicines/<%= med._id %>?_method=DELETE" method="POST">
+        <button>DELETE</button>
+       </form>
+      </div>
+    <% } %>
+  </body>
+</html>

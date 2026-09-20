@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Edit Page</title>
+  </head>
+  <body>
+    <h3>Edit your Medicine</h3>
+    <h3><%= med._id %></h3>
+    <form action="/medicines/<%= med._id %>?_method=PUT" method="POST">
+      <label for="n">Name : </label>
+      <input
+        type="text"
+        name="name"
+        id="n"
+        placeholder="Enter Medicine"
+        required
+        value="<%= med.name %>"
+      />
+      <br />
+      <br />
+      <label for="p"> Price : </label>
+      <input
+        type="number"
+        name="price"
+        id="p"
+        placeholder="enter price"
+        required
+        value="<%= med.price %>"
+      />
+      <br />
+      <br />
+      <label for="q">Quantity : </label>
+      <input
+        type="number"
+        name="quantity"
+        id="q"
+        placeholder="enter quantity"
+        required
+        value="<%= med.quantity %>"
+      />
+      <br />
+      <br />
+      <label for="c">Category : </label>
+      <input
+        type="text"
+        name="category"
+        id="c"
+        placeholder="Enter category"
+        required
+        value="<%= med.category %>"
+      />
+      <br />
+      <br />
+      <button type="submit">submit</button>
+    </form>
+    <br />
+    <a href="/medicines"><button>back to show page</button></a>
+  </body>
+</html>

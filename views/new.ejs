@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>New Page</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <h3>Add New Medicine</h3>
+    <form action="/medicines" method="POST">
+      <label for="n">Name : </label>
+      <input
+        type="text"
+        name="name"
+        id="n"
+        placeholder="Enter Medicine"
+        required
+      />
+      <br />
+      <br />
+      <label for="p"> Price : </label>
+      <input
+        type="number"
+        name="price"
+        id="p"
+        placeholder="enter price"
+        required
+      />
+      <br />
+      <br />
+      <label for="q">Quantity : </label>
+      <input
+        type="number"
+        name="quantity"
+        id="q"
+        placeholder="enter quantity"
+        required
+      />
+      <br />
+      <br />
+      <label for="c">Category : </label>
+      <input
+        type="text"
+        name="category"
+        id="c"
+        placeholder="Enter category"
+        required
+      />
+      <br />
+      <br />
+      <button type="submit">submit</button>
+    </form>
+    <br />
+    <a href="/medicines"><button>back to show page</button></a>
+  </body>
+</html>

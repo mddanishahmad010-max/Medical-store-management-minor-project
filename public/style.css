@@ -1,0 +1,29 @@
+.box {
+  display: inline-block;
+  padding: 1rem;
+  margin: 1rem 0.5rem;
+  border: 2px solid black;
+  border-radius: 0.5rem;
+  background-color: rgb(231, 26, 176);
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+p {
+  color: azure;
+  font-size: 1.2rem;
+}
+a {
+  text-decoration: none;
+}
+button {
+  border: none;
+  padding: 0.5rem 1rem;
+  background-color: gray;
+  color: whitesmoke;
+  font-size: 1.1rem;
+  border-radius: 0.25rem;
+}
+button:hover {
+  background-color: blue;
+  cursor: pointer;
+  transform: scale(1.05);
+}
