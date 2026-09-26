@@ -20,7 +20,6 @@ app.use(express.urlencoded({ extended: true }));
 app.use(methodOverride("_method"));
 app.get("/", async (req, res) => {
   let allMed = await Medicine.find();
-  console.log(allMed);
   res.render("home.ejs", { allMed });
 });
 //read route or show route
@@ -33,7 +32,6 @@ app.get("/medicines/new", (req, res) => {
 });
 //create route
 app.post("/medicines", async (req, res) => {
-  //iska error ko apne se handle karna hai aur ejs page show karana hai error aane per
   try {
     let { name, price, quantity, category } = req.body;
     await Medicine.create({

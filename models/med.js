@@ -27,12 +27,12 @@ let medSch = new mongoose.Schema(
   },
   {
     timestamps: true,
-  }, //timestamps ko true per ek block me likh dene se schema banate time to ye apne se jab data insert hoga mondo db me to sath me createdAt and updatedAt do time create kar deta hai and jab bhi edit karte hai to updatedAt wala time bhi update ho jata hai jab bhi update karte hai
+  }, //timestamps ko true per ek block me likh dene se schema banate time to ye apne se jab data insert hoga mondodb me to sath me createdAt and updatedAt do time create kar deta hai and jab bhi edit karte hai to updatedAt wala time bhi update ho jata jai
 );
 let Medicine = mongoose.model("Medicine", medSch);
 module.exports = Medicine;
 //yahan per time aur date nikalne ke liye
-// toLocale...() wala method
+// toLocale() wala method
 // <p>Date: <%= med.updatedAt.toLocaleDateString() %></p>
 // <p>Time: <%= med.updatedAt.toLocaleTimeString() %></p>
 
